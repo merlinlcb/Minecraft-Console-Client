@@ -238,7 +238,7 @@ namespace MinecraftClient.ChatBots
             {
                 using (var image = new MagickImage(fileName))
                 {
-                    var size = new MagickGeometry(Config.Resize_To, Config.Resize_To);
+                    var size = new MagickGeometry((uint)Config.Resize_To, (uint)Config.Resize_To);
                     size.IgnoreAspectRatio = true;
 
                     image.Resize(size);
